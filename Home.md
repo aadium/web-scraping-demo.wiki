@@ -4,12 +4,12 @@ Welcome to the web scraping demo repository. In this repository, I have coded a 
 I have used different frameworks for the backend API and the Supabase Edge function.
 
 ### API
-For developing the backend API, I have used Node.js with the Node Package Manager (NPM). Also, I have written down the code in JavaScript as opposed to TypeScript.
+For developing the backend API, I have used Node.js with the Node Package Manager (NPM).
 
 I have created API endpoints that can fetch, create, and delete scrapers. I have also added endpoints for starting the web scraper (it triggers the edge function dealing with the web scraping) and to fetch the output data linked with a scraper. Additionally, I have also added the standard auth endpoints (sign in, sign up, sign out) that use Supabase auth for authentication.
 
 ### Edge Function
-For the Supabase edge function, I have used TypeScript, that is JavaScript with a type framework added to it. This is because Supabase requires its edge functions to be written in TypeScript, and also use the Deno Package Manager. Instead of downloading the actual packages, I just have to reference them with a link.
+For the Supabase edge function, I have used TypeScript, that is JavaScript with a type framework added to it. Supabase requires its edge functions to be written in TypeScript, and also use the Deno Package Manager. Instead of downloading the actual packages, I just have to reference them with a link.
 
 The setup for the supabase functions was a bit complicated. I first had to install the Supabase CLI for creating and editing a function locally. I then had to install Docker to be able to package the function for testing and deploying.
 
