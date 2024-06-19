@@ -1,5 +1,4 @@
-# Welocme to the web scraping demo repository.
-In this repository, I have coded a backend server capable of web scraping, and storing that data in a database.
+Welcome to the web scraping demo repository. In this repository, I have coded a backend server capable of web scraping, and storing that data in a database.
 
 ## Technologies Used
 I have used different frameworks for the backend API and the Supabase Edge function.
